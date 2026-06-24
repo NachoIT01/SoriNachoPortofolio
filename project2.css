@@ -1,0 +1,300 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.45);
+z-index:2;
+}
+
+.hero-slider{
+position:absolute;
+top:0;
+left:0;
+width:300%;
+height:100%;
+display:flex;
+transition:1s ease;
+z-index:1;
+}
+
+.slide{
+width:33.3333%;
+height:100%;
+background-size:cover;
+background-position:center;
+}
+
+.hero-text{
+position:relative;
+z-index:3;
+text-align:center;
+animation:fadeUp 1.2s ease;
+}
+
+.hero-text h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero-text p{
+font-size:20px;
+opacity:.9;
+}
+
+
+.hero-invitation{
+max-width:750px;
+margin:40px auto;
+padding:30px;
+background:#111;
+border:1px solid #222;
+border-radius:20px;
+text-align:center;
+animation:fadeUp 1.4s ease;
+}
+
+.invitation-text{
+font-size:20px;
+margin-bottom:15px;
+line-height:1.6;
+}
+
+.invitation-subtext{
+opacity:.8;
+}
+
+
+.story{
+padding:80px 20px;
+}
+
+.video-wrapper{
+max-width:850px;
+margin:auto;
+background:#111;
+border-radius:20px;
+overflow:hidden;
+border:1px solid #222;
+transition:.3s;
+}
+
+.video-wrapper:hover{
+transform:translateY(-5px);
+}
+
+.business-img{
+width:100%;
+height:420px;
+object-fit:cover;
+display:block;
+}
+
+.video-caption{
+padding:18px;
+font-size:22px;
+text-align:center;
+}
+
+.video-subtext{
+padding:0 20px 25px;
+text-align:center;
+opacity:.8;
+}
+
+
+.location{
+padding:80px 20px;
+text-align:center;
+}
+
+.location h2{
+font-size:38px;
+margin-bottom:40px;
+}
+
+.locations-wrapper{
+display:flex;
+gap:25px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.location-card{
+background:#111;
+border:1px solid #222;
+padding:30px;
+border-radius:20px;
+max-width:450px;
+width:100%;
+transition:.3s;
+}
+
+.location-card:hover{
+transform:translateY(-6px);
+border-color:#444;
+}
+
+.location-card h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.location-card p{
+opacity:.8;
+margin-bottom:10px;
+}
+
+
+.rsvp{
+padding:80px 20px;
+text-align:center;
+}
+
+.rsvp h2{
+font-size:38px;
+margin-bottom:35px;
+}
+
+.rsvp-form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.rsvp-form input{
+padding:14px;
+background:#111;
+border:1px solid #222;
+color:white;
+border-radius:12px;
+}
+
+.rsvp-form button{
+padding:14px;
+border:none;
+background:white;
+color:black;
+font-weight:700;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.rsvp-form button:hover{
+transform:translateY(-3px);
+}
+
+
+.footer{
+padding:30px;
+text-align:center;
+background:#050505;
+margin-top:60px;
+opacity:.8;
+}
+
+
+.back-home{
+position:fixed;
+top:20px;
+left:20px;
+z-index:999;
+}
+
+.back-home a{
+padding:12px 18px;
+background:#111;
+border:1px solid #222;
+color:white;
+text-decoration:none;
+border-radius:14px;
+transition:.3s;
+}
+
+.back-home a:hover{
+background:white;
+color:black;
+}
+
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(35px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+@media(max-width:768px){
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero-text p{
+font-size:16px;
+}
+
+.business-img{
+height:280px;
+}
+
+.location h2,
+.rsvp h2{
+font-size:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-text h1{
+font-size:32px;
+}
+
+.back-home{
+top:15px;
+left:15px;
+}
+
+.back-home a{
+padding:10px 15px;
+font-size:14px;
+}
+
+.hero-invitation{
+margin:25px 15px;
+padding:20px;
+}
+
+}

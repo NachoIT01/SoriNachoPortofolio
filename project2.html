@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🏢</title>
+
+<link rel="stylesheet" href="project2.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+
+<div class="back-home">
+    <a href="index.html">← Back</a>
+</div>
+
+
+
+<section class="hero">
+
+    <div class="hero-slider">
+        <div class="slide" style="background-image:url('img/business1.jpg')"></div>
+        <div class="slide" style="background-image:url('img/business2.jpg')"></div>
+        <div class="slide" style="background-image:url('img/business3.jpg')"></div>
+    </div>
+
+    <div class="hero-text">
+        <h1>[Business Name]</h1>
+        <p>[Description]</p>
+    </div>
+
+</section>
+
+
+
+<div class="hero-invitation">
+
+    <p class="invitation-text">
+        [Short Business Presentation]
+    </p>
+
+
+
+</div>
+
+
+
+<section class="story">
+
+    <div class="video-wrapper">
+
+        <img src="img/team.jpg" class="business-img">
+
+        <p class="video-caption">[ Our Team ]</p>
+
+        <p class="video-subtext">
+            [Video + Description]
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<section class="location">
+
+    <h2>Our Services</h2>
+
+    <div class="locations-wrapper">
+
+        <div class="location-card">
+            <h3>[Service 1]</h3>
+            <p>[Description]</p>
+            <p class="location-address">[Extra info]</p>
+        </div>
+
+        <div class="location-card">
+            <h3>[Service 2]</h3>
+            <p>[Description]</p>
+            <p class="location-address">[Extra info]</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="rsvp">
+
+    <h2>Contact Us</h2>
+
+    <form class="rsvp-form">
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <input type="text" placeholder="Phone Number">
+
+        <button type="submit">Send</button>
+
+    </form>
+
+</section>
+
+
+
+<footer class="footer">
+    <p>#2 | Project Example</p>
+</footer>
+
+
+<script>
+let currentSlide = 0;
+const slider = document.querySelector(".hero-slider");
+const totalSlides = 3;
+
+setInterval(() => {
+currentSlide = (currentSlide + 1) % totalSlides;
+slider.style.transform = `translateX(-${currentSlide * 33.3333}%)`;
+}, 5000);
+</script>
+
+</body>
+</html>
